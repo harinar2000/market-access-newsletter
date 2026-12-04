@@ -1,0 +1,252 @@
+{
+  "date": "2026-12-04",
+  "title": "US Market Access Weekly: Medicare price resets, 2027 formulary moves, and the 340B delay push",
+  "summary": "This week was about Medicare price resets: CMS's third negotiation round sets 2028 prices for 13 drugs, including the first Part B drugs and four oncology brands, and it removes generic-exposed brands such as Farxiga and Januvia from the program. On the commercial side, 2027 PBM exclusion lists are in. Express Scripts prefers Pfizer's Vyndamax over Attruby and Amvuttra and drops brand Xeljanz and Brukinsa, while Congress weighs a two-year delay of the 340B Rebate Model Pilot.",
+  "segments": [
+    "Specialty",
+    "Primary Care",
+    "Oncology"
+  ],
+  "stories": [
+    {
+      "headline": "CMS sets third-round Medicare negotiated prices for 13 drugs, first to include Part B",
+      "segment": "Cross-segment",
+      "category": "Policy & Regulatory",
+      "summary": "CMS announced Maximum Fair Prices for 13 Part B and Part D drugs (including Trulicity, Biktarvy, Cosentyx, Entyvio, Orencia, Kisqali, Verzenio, Erleada and Lenvima), effective Jan. 1, 2028, with estimated net savings of 45% ($9.2B). Pfizer's Xeljanz and Xolair get no MFP because generic/biosimilar competition is on the market, and Botox is carved out under the AbbVie v. HHS court order. The program now totals 37 negotiated drugs.",
+      "why_it_matters": "Rebuild 2028 Medicare net price and gross-to-net forecasts for any brand competing with these 13 molecules, and plan for Part B buy-and-bill economics changing for the first time.",
+      "source_name": "CMS Newsroom",
+      "source_url": "https://www.cms.gov/newsroom/press-releases/cms-announces-lower-negotiated-prices-13-high-cost-drugs",
+      "published": "2026-11-23"
+    },
+    {
+      "headline": "Bipartisan Senate bill would delay HRSA's 340B Rebate Model Pilot by two years",
+      "segment": "Cross-segment",
+      "category": "Policy & Regulatory",
+      "summary": "Sens. Chris Van Hollen and Josh Hawley introduced the 340B Rebate Model Delay Act on Dec. 3. It would require upfront 340B discounts from Jan. 1, 2027 through Dec. 31, 2028 and bar federal funds for the rebate pilot or a similar program in that window. It is the Senate companion to House bill H.R. 10770, and follows an Oct. 9 AHA-led lawsuit against the pilot.",
+      "why_it_matters": "Manufacturers preparing to launch 340B rebate mechanics on Jan. 1, 2027 need a contingency plan if Congress attaches the delay to year-end legislation.",
+      "source_name": "AHA News",
+      "source_url": "https://www.aha.org/news/headline/2026-12-04-bipartisan-senate-bill-would-delay-340b-rebate-model-pilot-program",
+      "published": "2026-12-04"
+    },
+    {
+      "headline": "New PBM disclosure law and DOL rule will expose spread pricing to employers",
+      "segment": "Cross-segment",
+      "category": "Payer & Pricing",
+      "summary": "A new federal law and an October Labor Department rule will require PBMs to disclose what they pay pharmacies and charge employer plans for each drug; DOL estimates $22B in savings over a decade. Cigna said it will comply but doubts the rule lowers drug spending, and the PCMA called the requirements redundant. Transparent PBMs report rising demand.",
+      "why_it_matters": "Employer clients armed with drug-level PBM data will scrutinize rebate-driven formulary positions, which could shift leverage in commercial contracting.",
+      "source_name": "Marketplace",
+      "source_url": "https://www.marketplace.org/story/2026/12/01/new-regulations-will-reveal-drug-middleman-fees",
+      "published": "2026-12-01"
+    },
+    {
+      "headline": "Stand-alone Part D plan market keeps shrinking: 316 regional PDP offerings in 2027",
+      "segment": "Cross-segment",
+      "category": "Payer & Pricing",
+      "summary": "Drug Channels' analysis of CMS data finds regional PDP offerings fall to 316 in 2027, from 360 in 2026 and 804 in 2023, a 61% decline since the IRA. Five sponsors will hold 94% of offerings, CVS Health and HCSC account for 41 of the 44 net offerings lost, and CMS is ending the PDP premium stabilization demonstration.",
+      "why_it_matters": "With fewer, more concentrated Part D sponsors carrying more catastrophic liability, each Medicare formulary negotiation now covers more lives.",
+      "source_name": "Drug Channels",
+      "source_url": "https://www.drugchannels.net/2026/12/",
+      "published": "2026-12-01"
+    },
+    {
+      "headline": "Express Scripts 2027 NPF prefers Vyndamax, excludes Attruby and Amvuttra for ATTR-CM",
+      "segment": "Specialty",
+      "category": "Competitor Access",
+      "summary": "PSG's review of the Express Scripts 2027 National Preferred Formulary says ESI will exclude BridgeBio's Attruby and Alnylam's Amvuttra for ATTR cardiomyopathy and name Pfizer's Vyndamax as the preferred alternative; Amvuttra stays covered for polyneuropathy. ESI will also exclude brand Xeljanz/Xeljanz XR in favor of low-cost generics, and the Stelara biosimilar Selarsdi. Overall the 2027 list has 26 new exclusions, down from 48 in 2026, by PSG's count.",
+      "why_it_matters": "This is a meaningful 2027 commercial formulary win for Vyndamax in ATTR-CM and a brand loss for Xeljanz, both effective Jan. 1, 2027.",
+      "source_name": "PSG",
+      "source_url": "https://www.psgconsults.com/blog/2027-formulary-changes-express-scripts/",
+      "published": "2026-11-19"
+    },
+    {
+      "headline": "First Part B negotiated prices: Orencia, Entyvio, Cosentyx IV and Cimzia move to 106% of MFP in 2028",
+      "segment": "Specialty",
+      "category": "Payer & Pricing",
+      "summary": "Reimbursement Watch calculates that 2028 Medicare payment at 106% of MFP cuts the Q4 2026 payment limit by about 49% for Orencia, 67% for Cosentyx IV and 28% for Entyvio, while Cimzia's MFP sits above its current limit. Manufacturers must either sell at no more than the MFP or refund providers within 14 days of claim data under CMS draft guidance; the default refund formula is not final.",
+      "why_it_matters": "Infusion practices facing a smaller 6% add-on may change site of care and product choice in rheumatology and IBD, so specialty access teams should model provider economics as well as net price.",
+      "source_name": "Reimbursement Watch",
+      "source_url": "https://reimbursementwatch.com/updates/medicare-negotiated-prices-2028-part-b-orencia-entyvio-cosentyx-cimzia-106-percent-mfp/",
+      "published": "2026-11-25"
+    },
+    {
+      "headline": "Horizon BCBSNJ moves Xolair biosimilar Omlyclo and Novartis' Rhapsido to preferred",
+      "segment": "Specialty",
+      "category": "Competitor Access",
+      "summary": "Horizon Blue Cross Blue Shield of New Jersey's Q4 2026 P&T decisions move remibrutinib (Rhapsido) to preferred status with PA effective Dec. 1, 2026, and Celltrion's omalizumab biosimilar Omlyclo to preferred with PA effective Jan. 1, 2027. Several new brands stay non-formulary, including icotrokinra (Icotyde) and baxdrostat (Baxfendy).",
+      "why_it_matters": "This is an early regional signal that payers will steer chronic urticaria and allergy patients toward the Xolair biosimilar and a new oral BTK inhibitor.",
+      "source_name": "Horizon BCBSNJ (via Public)",
+      "source_url": "https://pubt.io/view/5BA323A4532398459EF752EFE438F701086B9823",
+      "published": "2026-11-30"
+    },
+    {
+      "headline": "Prime Therapeutics: about 90% of Medicare Stelara users switched to biosimilar in 2026",
+      "segment": "Specialty",
+      "category": "Payer & Pricing",
+      "summary": "Prime Therapeutics said it worked with CMS to add a Stelara biosimilar to Medicare formularies after bids were filed. About 90% of Stelara users in the Medicare plans it serves switched, saving an estimated ~$27M this year. Prime's CEO urged Congress to address patent thickets and make it easier for biosimilars to compete.",
+      "why_it_matters": "It shows how fast a Blues-owned PBM can move Medicare share once a biosimilar arrives, a useful benchmark for any specialty brand facing loss of exclusivity.",
+      "source_name": "Prime Therapeutics",
+      "source_url": "https://www.primetherapeutics.com/w/in-conversation-with-healthcare-leaders-prime-urges-action-on-drug-costs-biosimilar-competition",
+      "published": "2026-11-30"
+    },
+    {
+      "headline": "Bipartisan House bills target biosimilar 'rebate walls' and the IRA pill penalty",
+      "segment": "Specialty",
+      "category": "Policy & Regulatory",
+      "summary": "Rep. Jake Auchincloss and five colleagues introduced four bills. One would bar rebate agreements that advantage branded biologics when biosimilars are available. Another would put small molecules on the same 13-year negotiation timeline as biologics. The others would expand first-dollar HSA coverage for chronic-condition drugs and create an FDA pilot giving domestic generic makers a 30-day filing head start.",
+      "why_it_matters": "A ban on rebate walls would directly change how brands defend formulary position against biosimilars; watch for the bills to resurface under the new Democratic majority.",
+      "source_name": "Fierce Pharma",
+      "source_url": "https://www.fiercepharma.com/pharma/lawmakers-push-bipartisan-package-cut-drug-prices-biosimilar-competition-domestic",
+      "published": "2026-12-04"
+    },
+    {
+      "headline": "Copay accumulator ruling still unenforced as patient class action emerges",
+      "segment": "Specialty",
+      "category": "Policy & Regulatory",
+      "summary": "At the Patient Pathways conference, the HIV and Hepatitis Policy Institute said the 2023 court ruling that effectively bars copay accumulators (except for brands with generic equivalents) still has not been enforced. House appropriations report language urged CMS to act, but it is non-binding. A class action has also been filed by a UnitedHealthcare-insured patient whose $26,000 in copay assistance stopped counting.",
+      "why_it_matters": "Specialty copay program budgets will keep leaking to accumulators and maximizers until enforcement or litigation forces a change.",
+      "source_name": "BioXconomy",
+      "source_url": "https://www.bioxconomy.com/access-and-channel/copay-accumulator-ban-still-unenforced-years-later",
+      "published": "2026-12-01"
+    },
+    {
+      "headline": "FDA accepts Pfizer's LITFULO filing in nonsegmental vitiligo; decision in 2H 2027",
+      "segment": "Specialty",
+      "category": "Policy & Regulatory",
+      "summary": "FDA accepted Pfizer's supplemental application for LITFULO (ritlecitinib) in adults with nonsegmental vitiligo, with a PDUFA date in the second half of 2027, based on the TRANQUILLO Phase 3 program. FDA also recently granted LITFULO Breakthrough Therapy Designation in moderate alopecia areata.",
+      "why_it_matters": "It starts the clock on payer evidence and positioning work for a JAK-class label expansion into a category where oral systemic options are limited.",
+      "source_name": "Pfizer",
+      "source_url": "https://www.pfizer.com/news/press-release/press-release-detail/fda-accepts-pfizers-application-litfulo-adults-nonsegmental",
+      "published": "2026-12-02"
+    },
+    {
+      "headline": "CMS drops Farxiga, Januvia, Janumet, Ofev and Pomalyst from negotiation in 2028 after generic entry",
+      "segment": "Primary Care",
+      "category": "Policy & Regulatory",
+      "summary": "CMS said Farxiga, Januvia, Janumet/Janumet XR, Ofev and Pomalyst will cease to be selected drugs on Jan. 1, 2028, with MFPs still applying through 2027, after finding bona fide generic marketing. Xolair stays selected through 2028 with no MFP, and Entresto, Stelara, Xarelto and NovoLog/Fiasp leave the program Jan. 1, 2027.",
+      "why_it_matters": "Once MFPs lapse, generic dynamics take over pricing in the SGLT2 and DPP-4 classes, which changes the competitive math for branded cardiometabolic agents.",
+      "source_name": "NCPA (summarizing CMS HPMS memo)",
+      "source_url": "https://ncpa.org/newsroom/qam/2026/12/03/cms-issues-update-drugs-mdpnp",
+      "published": "2026-12-03"
+    },
+    {
+      "headline": "Trulicity takes an 84% Medicare cut; Tradjenta renegotiated to $81/month",
+      "segment": "Primary Care",
+      "category": "Payer & Pricing",
+      "summary": "Lilly agreed to an 84% reduction on Trulicity, from $965 to $150 per 30-day supply in 2028. Boehringer's Tradjenta, the program's first renegotiation, will be $81/month, 83% below its 2025 Medicare price. Gilead's Biktarvy was cut 37% to $2,600/month.",
+      "why_it_matters": "Primary care GLP-1 and DPP-4 Medicare benchmarks are being reset sharply lower, which will feed into Part D formulary bids and commercial price pressure.",
+      "source_name": "Fierce Pharma",
+      "source_url": "https://www.fiercepharma.com/pharma/medicare-projects-92b-drug-cost-savings-latest-round-price-negotiations",
+      "published": "2026-11-24"
+    },
+    {
+      "headline": "Maryland PDAB sets Dec. 14 meeting as Jardiance and Ozempic upper payment limits near",
+      "segment": "Primary Care",
+      "category": "Policy & Regulatory",
+      "summary": "Maryland's PDAB scheduled an ad hoc board meeting for Dec. 14, revising the agenda on Dec. 2. The board has voted UPLs of $204 per 30-day supply for Jardiance ($6.80/pill) and $274 per 30-day supply for Ozempic, per its draft regulations. State and local government plans may apply them voluntarily from Jan. 1, 2027, and must comply after Jan. 1, 2028.",
+      "why_it_matters": "These are the first state UPLs on high-volume primary care brands, and they set a reference point other PDABs and public purchasers may cite.",
+      "source_name": "Maryland Prescription Drug Affordability Board",
+      "source_url": "https://pdab.maryland.gov/public-meetings/board-meetings/december-2026-prescription-drug-affordability-board-ad-hoc-meeting",
+      "published": "2026-12-02"
+    },
+    {
+      "headline": "FDA approves Ozempic pill 25 mg; Novo says all Part D plans will cover it from January",
+      "segment": "Primary Care",
+      "category": "Competitor Access",
+      "summary": "Novo Nordisk received FDA approval for a 25 mg dose of oral semaglutide (Ozempic pill) for type 2 diabetes, with availability in January 2027 through retail, NovoCare home delivery and telehealth. Novo says Ozempic is covered on 99% of commercial plans, the 25 mg pill will be covered on all Medicare Part D plans, and the copay card offers as little as $25/month.",
+      "why_it_matters": "Universal Part D coverage at launch shows how much access leverage the semaglutide franchise has in diabetes.",
+      "source_name": "Novo Nordisk (PR Newswire)",
+      "source_url": "https://www.prnewswire.com/news-releases/novos-ozempic-pill-the-only-glp-1-peptide-pill-for-adults-with-type-2-diabetes-now-fda-approved-in-higher-25-mg-dose-302956036.html",
+      "published": "2026-12-02"
+    },
+    {
+      "headline": "Oral GLP-1 tracker: Thanksgiving dip for Wegovy pill and Foundayo",
+      "segment": "Primary Care",
+      "category": "Competitor Access",
+      "summary": "IQVIA data cited by Citi and Jefferies show Lilly's Foundayo at about 59K scripts for the week of Nov. 27, down from about 69K. Novo's Wegovy pill fell to about 152K from about 184K the prior week. Foundayo still trails the Wegovy pill's pace at the same point in its launch (about 181K at week 34).",
+      "why_it_matters": "Novo's first-mover lead in oral obesity is holding, which shapes payer appetite for preferred-product deals in the oral GLP-1 class.",
+      "source_name": "Fierce Pharma",
+      "source_url": "https://www.fiercepharma.com/pharma/oral-glp-1-tracker-launch-trajectories-lilly-foundayo-novo-wegovy-pill",
+      "published": "2026-12-04"
+    },
+    {
+      "headline": "2027 PBM exclusion lists: ESI drops Zepbound KwikPens and vials, keeps single-dose pens",
+      "segment": "Primary Care",
+      "category": "Payer & Pricing",
+      "summary": "A compilation of the 2027 exclusion lists counts 37 new exclusions on Express Scripts National Preferred and 80 on Optum Rx Premium Standard, both effective Jan. 1, 2027. ESI excludes Zepbound KwikPens and vials but keeps single-dose pens preferred. Optum newly excludes brands such as Januvia and Xigduo XR as generics arrive, and CVS Caremark's Standard Control removes 22 products.",
+      "why_it_matters": "Exclusions down to the form and strength mean contracting and pull-through teams need to check coverage by NDC, not just by brand.",
+      "source_name": "FormuLedger",
+      "source_url": "https://formuledger.com/pbm-exclusions-2027/",
+      "published": "2026-11-26"
+    },
+    {
+      "headline": "Kisqali, Verzenio, Erleada and Lenvima take 40-50% Medicare price cuts for 2028",
+      "segment": "Oncology",
+      "category": "Payer & Pricing",
+      "summary": "All four cancer drugs in the third negotiation round had their Medicare prices cut by 40% to 50%, per CMS data reported by Fierce Pharma. They carried the highest per-month costs of the 13 drugs. The CDK4/6 inhibitors Kisqali and Verzenio are both now subject to negotiated prices starting in 2028.",
+      "why_it_matters": "Negotiated Medicare prices on both CDK4/6 inhibitors reset the HR+ breast cancer price benchmark and squeeze room for oral oncology rebate competition in Part D.",
+      "source_name": "Fierce Pharma",
+      "source_url": "https://www.fiercepharma.com/pharma/medicare-projects-92b-drug-cost-savings-latest-round-price-negotiations",
+      "published": "2026-11-24"
+    },
+    {
+      "headline": "Cogent launches Ekitna in second-line GIST at about $49,000/month WAC with a broad support program",
+      "segment": "Oncology",
+      "category": "Competitor Access",
+      "summary": "FDA approved Cogent's bezuclastinib (Ekitna) with sunitinib for advanced GIST after imatinib, the first new second-line option in over 20 years, with a boxed warning for hepatotoxicity. WAC is just over $49,000 per month. Cogent offers a free 30-day supply while coverage is secured, up to $15,000/year in copay help, and free drug for eligible patients who can't use copay assistance.",
+      "why_it_matters": "This is a template for a small-company oncology launch: premium WAC paired with bridge supply and patient assistance to get through PA delays.",
+      "source_name": "Fierce Pharma",
+      "source_url": "https://www.fiercepharma.com/pharma/cogent-secures-2nd-line-approval-rare-stomach-cancer-first-20-years",
+      "published": "2026-11-25"
+    },
+    {
+      "headline": "Roche's Wilserdly wins adjuvant breast cancer approval, a first for an oral SERD",
+      "segment": "Oncology",
+      "category": "Competitor Access",
+      "summary": "On Nov. 23, FDA approved giredestrant (Wilserdly) as adjuvant monotherapy for ER+/HER2- stage I-III breast cancer at intermediate to high risk of recurrence. That followed its Nov. 16 approval in ESR1-mutated advanced disease. BioPharma Dive reported a list price of $22,500 per month, citing a Roche spokesperson.",
+      "why_it_matters": "An adjuvant oral SERD at metastatic-level pricing opens a large, long-duration Part D and commercial budget line in early breast cancer.",
+      "source_name": "FDA (Oncology Approval Notifications)",
+      "source_url": "https://www.fda.gov/drugs/cancer-approvals/oncology-cancerhematologic-malignancies-approval-notifications",
+      "published": "2026-11-23"
+    },
+    {
+      "headline": "CVS Caremark, BCBS North Dakota and Centene's Superior set Lyrfigtu policies ahead of US launch",
+      "segment": "Oncology",
+      "category": "Payer & Pricing",
+      "summary": "Ahead of a planned December launch, CVS Caremark set specialty quantity limits for HLB/Elevar's FGFR2 inhibitor Lyrfigtu (lirafugratinib) in cholangiocarcinoma: one box per 28 days per dose strength. BCBS North Dakota added it to its 2027 PA list from January, and Superior HealthPlan (including Ambetter) will apply a coverage policy from Feb. 1.",
+      "why_it_matters": "It shows how quickly PBMs and plans now set utilization management on orphan oncology launches, which is a reason to engage before the launch date.",
+      "source_name": "The Herald Business",
+      "source_url": "https://biz.heraldcorp.com/article/10951188",
+      "published": "2026-11-27"
+    },
+    {
+      "headline": "FDA grants accelerated approval to tirabrutinib (Velexbru) for relapsed PCNSL",
+      "segment": "Oncology",
+      "category": "Policy & Regulatory",
+      "summary": "On Dec. 3, FDA granted accelerated approval to Deciphera's tirabrutinib (Velexbru), a BTK inhibitor, for adults with primary CNS lymphoma after at least one prior line including high-dose methotrexate. The approval was based on a 68% ORR and a 9.3-month median duration of response in 47 patients. The drug has orphan designation.",
+      "why_it_matters": "A new orphan BTK entrant on accelerated approval will face confirmatory-evidence questions from payers and adds to an increasingly crowded BTK formulary class.",
+      "source_name": "FDA",
+      "source_url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-tirabrutinib-primary-central-nervous-system-lymphoma",
+      "published": "2026-12-03"
+    },
+    {
+      "headline": "Horizon BCBSNJ moves Neulasta to non-formulary and prefers Udenyca and Fulphila",
+      "segment": "Oncology",
+      "category": "Payer & Pricing",
+      "summary": "Effective Jan. 1, 2027, Horizon BCBSNJ will move reference pegfilgrastim Neulasta to non-formulary status and prefer the biosimilars Udenyca and Fulphila (both with PA). The pegfilgrastim biosimilar Armlupeg remains non-formulary.",
+      "why_it_matters": "Oncology supportive-care biosimilar steering keeps expanding at regional Blues plans, which is a preview for other reference biologics in oncology.",
+      "source_name": "Horizon BCBSNJ (via Public)",
+      "source_url": "https://pubt.io/view/5BA323A4532398459EF752EFE438F701086B9823",
+      "published": "2026-11-30"
+    },
+    {
+      "headline": "Express Scripts excludes Brukinsa in 2027, narrowing the BTK inhibitor class",
+      "segment": "Oncology",
+      "category": "Competitor Access",
+      "summary": "PSG reports that ESI's 2027 National Preferred Formulary will exclude BeOne's Brukinsa, and Lilly's Jaypirca stays excluded. Calquence or Imbruvica are the preferred alternatives depending on indication. PSG advises plan sponsors to make sure a clear oncology exception process is in place.",
+      "why_it_matters": "Oral oncology is no longer protected from commercial PBM exclusions, so brands in crowded classes should expect rebate-driven exclusivity battles.",
+      "source_name": "PSG",
+      "source_url": "https://www.psgconsults.com/blog/2027-formulary-changes-express-scripts/",
+      "published": "2026-11-19"
+    }
+  ]
+}
